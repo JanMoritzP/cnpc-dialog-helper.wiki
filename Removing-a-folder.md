@@ -1,0 +1,1 @@
+To remove a folder, select it in the dropdown list on the top, then hit "remove folder". This will delete the folder and all dialogs within the folder. Please be aware that you cannot undo this action and there will not be a second dialog to confirm. If you click the button, the folder is gone.
