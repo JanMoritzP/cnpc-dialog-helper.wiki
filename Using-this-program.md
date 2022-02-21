@@ -1,1 +1,0 @@
-After you ran the program with python, you can see the interface with an empty dropdown list and several buttons. If this is for an entirely new project, you need to create a folder for dialogs first. For that, enter a new name for a folder in the textbox and click "create folder"
