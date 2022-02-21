@@ -13,4 +13,4 @@
 ### [Deleting](https://github.com/JanMoritzP/cnpc-dialog-helper/wiki/Modifying-dialogs#deleting)
 ### [Linking](https://github.com/JanMoritzP/cnpc-dialog-helper/wiki/Modifying-dialogs#linking)
 
-[Removing a folder](https://github.com/JanMoritzP/cnpc-dialog-helper/wiki/Removing-a-folder)
+## [Removing a folder](https://github.com/JanMoritzP/cnpc-dialog-helper/wiki/Removing-a-folder)
